@@ -13,6 +13,8 @@
 
 ---
 
+# Fuck Anthropic | Fuck Dario Amodei
+
 ![Profile views](https://komarev.com/ghpvc/?username=Minsecrus&label=Profile%20views&color=0e75b6&style=flat) ![QQ](https://img.shields.io/badge/QQ-2972853299-12B7F5?logo=tencentqq&logoColor=white)
 
 ## 💭 What I Believe
